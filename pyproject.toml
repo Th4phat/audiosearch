@@ -47,8 +47,8 @@ dev = [
 audiosearch = "audiosearch.cli:cli"
 
 [project.urls]
-Repository = "https://github.com/anomalyco/audiosearch"
-Issues = "https://github.com/anomalyco/audiosearch/issues"
+Repository = "https://github.com/th4phat/audiosearch"
+Issues = "https://github.com/th4phat/audiosearch/issues"
 
 [tool.setuptools.packages.find]
 include = ["audiosearch*"]
