@@ -1,0 +1,39 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+*.egg-info/
+*.egg
+dist/
+build/
+eggs/
+*.whl
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Project-specific
+.agents/
+.claude/
+.ruff_cache/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+
+# Lock files (optional - uncomment if you don't want to track)
+# uv.lock
